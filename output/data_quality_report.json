@@ -1,0 +1,11 @@
+{
+    "row_count": 12,
+    "missing_values": {
+        "date": 1,
+        "customer_id": 1,
+        "country": 1,
+        "product": 0,
+        "revenue": 3
+    },
+    "duplicate_rows": 0
+}

@@ -1,0 +1,13 @@
+date,customer_id,country,product,revenue
+,101,France,Laptop,1200
+2024-01-02,102,Germany,Keyboard,80
+2024-01-03,103,France,Mouse,62
+2024-01-04,103,Italy,Mouse,25
+2024-01-05,104,Spain,Laptop,
+2024-01-06,105,,Mouse,30
+2024-01-03,103,France,Mouse,8877
+2024-01-04,103,France,Mouse,32
+2024-01-05,,Spain,Laptop,
+2024-01-03,103,France,Mouse,2125
+2024-11-04,103,Italy,Mouse,212215
+2024-01-45,104,Spain,Laptop,
